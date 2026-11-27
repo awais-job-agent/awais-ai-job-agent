@@ -1,0 +1,51 @@
+{
+  "name": "Awais Mahmood",
+  "location": "Lahore, Pakistan",
+  "contact": "+92 306 0080252 | awaismahmood2723@gmail.com | linkedin.com/in/awais-mahmood-23492a164",
+  "role": "Software Engineer | .NET Full Stack Developer",
+  "experience_years": "5+",
+  "education": "BS Computer Science - University of Sargodha (2017-2021)",
+  "experience": [
+    {
+      "company": "TEKHQS",
+      "role": "Software Engineer",
+      "period": "Jul 2024 - Oct 2026",
+      "highlights": [
+        "TMS: GPS-based real-time vehicle tracking & Blazor dashboards",
+        "Ebizcharge Customer Portal & Virtual Terminal: Payment & invoice workflows, secure payment APIs, responsive Blazor UI"
+      ]
+    },
+    {
+      "company": "ibex",
+      "role": "Software Engineer",
+      "period": "Jan 2023 - Jun 2024",
+      "highlights": [
+        "Daraz OTP Message Sender System: High-concurrency SMS OTP delivery, error handling & monitoring",
+        "Jazz Enteract Engage: Omnichannel WhatsApp, Facebook, Instagram, YouTube, Twitter, email & SMS integrations"
+      ]
+    },
+    {
+      "company": "Mammoth-AI LLC",
+      "role": "Software Engineer",
+      "period": "Jun 2021 - Dec 2022",
+      "highlights": [
+        "AssuriCare: Healthcare platform for home care agencies & legacy-to-.NET 6 upgrade",
+        "Central Aggregator: Multi-source insurance data processing APIs, validation & optimization"
+      ]
+    }
+  ],
+  "skills": [
+    "C#", ".NET", ".NET Core", ".NET 5/6", "Web API", "OOP", "WinForms", "WCF",
+    "Blazor Server & WebAssembly", "HTML", "CSS/SASS", "JavaScript", "TypeScript",
+    "RESTful APIs", "Payment Gateways", "SMS/WhatsApp/Social/Email APIs",
+    "SQL Server", "PostgreSQL", "MySQL", "Entity Framework Core", "LINQ", "Redis Cache",
+    "Azure App Services", "Azure Blob Storage", "Azure DevOps", "AWS", "CI/CD",
+    "Monolithic & Microservices", "Clean Architecture", "Git", "GitLab", "Postman", "Swagger UI", "SSMS", "Serilog"
+  ],
+  "targets": {
+    "Pakistan": "PKR 250,000-400,000 (Remote, Onsite, Hybrid — joining within 1 week)",
+    "Gulf": "USD 1,500-2,500 (Remote or Onsite with visa sponsorship)",
+    "Global": "USD 2,000-3,000 (Worldwide remote or Onsite with visa sponsorship)"
+  },
+  "rules": "Never invent fake experience. Keep proposals concise, technical, and client-focused. Never auto-submit applications without user approval."
+}
